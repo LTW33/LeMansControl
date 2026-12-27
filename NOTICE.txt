@@ -1,0 +1,39 @@
+Le Mans Control 2.0 — независимая утилита для Windows.
+Названия устройств и игр принадлежат соответствующим правообладателям.
+Приложение не содержит драйверов и прошивок производителя.
+
+Сведения о совместимости и форматах данных:
+
+ARDOR GAMING Le Mans, руководства и характеристики:
+https://ardor-gaming.com/product/29670904/rul-ardor-gaming-le-mans-chernyj/
+
+Документация по открытой телеметрии AC / ACC:
+https://github.com/rrennoir/PyAccSharedMemory
+
+Структура SharedMemoryInterface для Le Mans Ultimate:
+https://github.com/TinyPedal/pyLMUSharedMemory/tree/8d6d46e08f912e1c8995be60b16e3ddc720950ce
+
+Описание протокола светодиодной полосы PXN V12 Lite: 5nax.
+https://github.com/5nax/PXN-v12Lite-Led-Control---Simhub-Plugin
+
+MIT License (PXN V12 Lite SimHub LED Controller)
+
+Copyright (c) 2026 5nax
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
